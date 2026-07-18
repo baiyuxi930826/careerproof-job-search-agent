@@ -1,0 +1,62 @@
+[
+  {
+    "fit_score": 82,
+    "matched_terms": ["ai agent", "workflow"],
+    "missing_terms": ["kubernetes"],
+    "best_resume_path": "examples/resume.sample.md",
+    "job": {
+      "fingerprint": "sample-ai-workflow-001",
+      "title": "AI Agent Workflow Engineer",
+      "company": "Example Labs",
+      "description": "Build reliable AI agent workflows, evaluations, and human approval controls for customer-facing applications.",
+      "published_at": "2026-07-17T00:00:00Z",
+      "original_url": "https://example.com/jobs/ai-workflow-001",
+      "location": "Remote",
+      "remote": "Remote",
+      "salary": "$120k-$160k",
+      "source": "fixture",
+      "tags": ["AI Agent", "Python", "Evaluation"],
+      "categories": ["Engineering"]
+    }
+  },
+  {
+    "fit_score": 67,
+    "matched_terms": ["backend engineer"],
+    "missing_terms": ["stream processing"],
+    "best_resume_path": "examples/resume.sample.md",
+    "job": {
+      "fingerprint": "sample-backend-002",
+      "title": "Backend Product Engineer",
+      "company": "Sample Systems",
+      "description": "Design APIs and data services for a small product team. Hybrid work is available.",
+      "published_at": "2026-07-14T00:00:00Z",
+      "original_url": "https://example.com/jobs/backend-002",
+      "location": "Hybrid",
+      "remote": "Hybrid",
+      "salary": "$105k-$140k",
+      "source": "fixture",
+      "tags": ["Backend Engineer", "Python"],
+      "categories": ["Engineering"]
+    }
+  },
+  {
+    "fit_score": 75,
+    "matched_terms": ["ai"],
+    "missing_terms": [],
+    "best_resume_path": "examples/resume.sample.md",
+    "job": {
+      "fingerprint": "sample-sales-003",
+      "title": "Enterprise AI Sales",
+      "company": "Demo Cloud",
+      "description": "Commission-only enterprise sales role for AI services.",
+      "published_at": "2026-07-16T00:00:00Z",
+      "original_url": "https://example.com/jobs/sales-003",
+      "location": "Remote",
+      "remote": "Remote",
+      "salary": "Commission only",
+      "source": "fixture",
+      "tags": ["AI"],
+      "categories": ["Sales"]
+    }
+  }
+]

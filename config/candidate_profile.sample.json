@@ -1,0 +1,42 @@
+{
+  "schema_version": "2026-07-18",
+  "interaction": {
+    "language": "en",
+    "daily_digest_limit": 5,
+    "explain_recommendations": true,
+    "never_pad_recommendations": true
+  },
+  "search": {
+    "minimum_score": 55,
+    "freshness_days": 30,
+    "target_role_groups": [
+      {
+        "name": "AI Applications",
+        "priority": 1,
+        "terms": ["ai agent", "llm application", "agentic", "workflow engineer"]
+      },
+      {
+        "name": "Data and Product Engineering",
+        "priority": 2,
+        "terms": ["data engineer", "product engineer", "backend engineer", "full stack"]
+      }
+    ],
+    "preferred_locations": ["remote", "hybrid"],
+    "blocked_locations": [],
+    "hard_exclude_title_terms": ["sales", "account executive"],
+    "soft_exclude_terms": ["commission only", "unpaid"]
+  },
+  "application": {
+    "mode": "approval_required",
+    "daily_prepare_limit": 3,
+    "daily_submit_limit": 1,
+    "auto_prepare_tiers": ["A", "B"],
+    "allowed_channels": ["browser_assisted", "email", "platform_api"],
+    "stop_conditions": [
+      "captcha",
+      "new_required_question",
+      "artifact_hash_changed",
+      "platform_terms_unclear"
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "JobSearchCandidateProfile",
+  "type": "object",
+  "required": ["schema_version", "interaction", "search", "application"],
+  "properties": {
+    "schema_version": {"type": "string"},
+    "interaction": {
+      "type": "object",
+      "required": ["language", "daily_digest_limit"],
+      "additionalProperties": true
+    },
+    "search": {
+      "type": "object",
+      "required": ["minimum_score", "freshness_days", "target_role_groups"],
+      "properties": {
+        "minimum_score": {"type": "number"},
+        "freshness_days": {"type": "integer"},
+        "target_role_groups": {"type": "array"},
+        "preferred_locations": {"type": "array"},
+        "blocked_locations": {"type": "array"},
+        "hard_exclude_title_terms": {"type": "array"},
+        "soft_exclude_terms": {"type": "array"}
+      },
+      "additionalProperties": true
+    },
+    "application": {
+      "type": "object",
+      "required": ["mode", "daily_prepare_limit", "daily_submit_limit"],
+      "additionalProperties": true
+    }
+  },
+  "additionalProperties": true
+}

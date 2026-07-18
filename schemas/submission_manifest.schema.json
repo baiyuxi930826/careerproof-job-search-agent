@@ -1,0 +1,34 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "JobSearchSubmissionManifest",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "created_at",
+    "action",
+    "status",
+    "entry_id",
+    "application_path",
+    "artifact_path",
+    "artifact_hash",
+    "channel",
+    "target",
+    "submission_idempotency_key",
+    "execution_policy"
+  ],
+  "properties": {
+    "schema_version": {"type": "string"},
+    "created_at": {"type": "string"},
+    "action": {"const": "platform_apply"},
+    "status": {"type": "string"},
+    "entry_id": {"type": "string"},
+    "application_path": {"type": "string"},
+    "artifact_path": {"type": "string"},
+    "artifact_hash": {"type": "string"},
+    "channel": {"enum": ["browser_assisted", "email", "platform_api"]},
+    "target": {"type": "string"},
+    "submission_idempotency_key": {"type": "string"},
+    "execution_policy": {"type": "object"}
+  },
+  "additionalProperties": true
+}

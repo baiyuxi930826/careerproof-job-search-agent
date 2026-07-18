@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "JobSearchApplicationQueue",
+  "type": "object",
+  "required": ["schema_version", "generated_at", "mode", "entry_count", "entries"],
+  "properties": {
+    "schema_version": {"type": "string"},
+    "generated_at": {"type": "string"},
+    "mode": {"type": "string"},
+    "entry_count": {"type": "integer"},
+    "entries": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["entry_id", "idempotency_key", "job_fingerprint", "status", "company", "role", "job_url"],
+        "additionalProperties": true
+      }
+    }
+  },
+  "additionalProperties": true
+}
