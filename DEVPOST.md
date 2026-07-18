@@ -2,7 +2,7 @@
 
 ## Project name
 
-Job Search Agent V3
+CareerProof Job Search Agent
 
 ## Tagline
 

@@ -1,4 +1,4 @@
-# Job Search Agent V3
+# CareerProof Job Search Agent
 
 An explainable, local-first job discovery workflow that refuses to confuse “recommended” with “submitted.” It ranks opportunities against an editable profile, remembers feedback, builds an idempotent preparation queue, enforces valid state transitions, and binds the exact application artifact to a SHA-256 approval manifest.
 
